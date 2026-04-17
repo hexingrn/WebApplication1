@@ -1,0 +1,25 @@
+﻿@model WebApplication1.Models.User
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<h2>Login</h2>
+
+<form asp-action="Index" method="post">
+    <div class="form-group">
+        <label>Username</label>
+        <input asp-for="Username" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Password</label>
+        <input asp-for="Password" type="password" class="form-control" />
+    </div>
+    <br />
+    <button type="submit" class="btn btn-primary">Sign In</button>
+</form>
+
+@if (ViewBag.Mesaj != null)
+{
+    <p class="text-danger">@ViewBag.Mesaj</p>
+}
